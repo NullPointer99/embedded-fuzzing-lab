@@ -1,0 +1,4 @@
+# file: C:\Users\kezia\embedded-fuzzing-lab\python_parser\validator.py
+# hypothesis_version: 6.151.11
+
+[100, 10000000, ';', '=', 'AUTO', 'MANUAL', 'PIN', 'RESET', 'SAFE', 'SET_MODE', 'SET_TEMP', 'UPLOAD', 'command', 'file', 'size', 'value']

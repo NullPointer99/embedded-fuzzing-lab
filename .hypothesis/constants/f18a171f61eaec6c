@@ -1,0 +1,4 @@
+# file: C:\Users\kezia\embedded-fuzzing-lab\python_parser\parser.py
+# hypothesis_version: 6.151.11
+
+[256, ':', 'PIN', 'RESET', 'SET_MODE', 'SET_TEMP', 'UPLOAD', 'command', 'command too long', 'value']
